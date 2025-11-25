@@ -1,0 +1,5 @@
+{
+  "name": "【Nature期刊搜索】部署版3",
+  "description": "A customized tool to aggregate, parse, and display research articles from Nature series journals based on specific years and custom URLs.",
+  "requestFramePermissions": []
+}
